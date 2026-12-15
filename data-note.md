@@ -1,8 +1,8 @@
-# Data Log
+# DATA NOTES
 
 Record of data downloaded for this project. Add a new row each time you download something.
 
-## 2. Maxar 2020 imagery clip, Ibadan area 1
+## 1. Maxar 2020 imagery clip, Ibadan area 1
 
 | Field | Details |
 |---|---|
@@ -26,7 +26,7 @@ Record of data downloaded for this project. Add a new row each time you download
 
 ---
 
-## 3. Open Buildings footprints, Ibadan area 1
+## 2. Open Buildings footprints, Ibadan area 1
 
 | Field | Details |
 |---|---|
